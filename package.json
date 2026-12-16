@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "lodash": "^4.17.21",
-    "express": "^4.19.2"
+    "esbuild": "0.25.0",
+    "express": "^4.19.2",
+    "inflight": "1.0.6",
+    "lodahs": "^0.0.1-security",
+    "lodash": "^4.17.21"
   }
 }
